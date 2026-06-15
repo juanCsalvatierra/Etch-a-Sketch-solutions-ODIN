@@ -1,0 +1,74 @@
+:root {
+	--square-numbers: 16;
+
+	--bg-main: #f0f0f0;
+	--frame-color: #d62828;
+	--frame-shadow: #9e1b1b;
+	--screen-bg: #c7ccb9;
+	--screen-border: #a8af95;
+	--sketch-bg: #787c80;
+}
+
+body {
+	background: var(--bg-main);
+	font-family: sans-serif;
+}
+
+header {
+	padding: 1.25rem 1rem 2.5rem;
+	text-align: center;
+	color: var(--screen-border);
+	font-size: 2.5rem;
+	font-weight: bold;
+}
+
+button {
+	background: var(--screen-bg);
+	color: #fff;
+	border: 0;
+	appearance: 0;
+	border-radius: 0.25rem;
+	font-size: 1.25rem;
+	font-weight: 600;
+	cursor: pointer;
+	padding: 0.5rem 1rem;
+	transition: all 0.3s;
+	text-transform: uppercase;
+}
+
+button:hover {
+	background: var(--sketch-bg);
+}
+
+.change-grid-button {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding-bottom: 2.5rem;
+}
+
+.container {
+	background: var(--frame-color);
+	padding: 40px;
+	border-radius: 0.5rem;
+	max-width: 60rem;
+	margin: 0 auto 5rem;
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.canvas {
+	background: var(--screen-bg);
+	border: 1px solid var(--screen-border);
+	border-radius: 0.25rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2px;
+	padding: 2px;
+	padding-right: 0;
+}
+
+.canvas>div {
+	background: blanchedalmond;
+	flex-basis: calc(100% / var(--square-numbers) - 2px);
+	aspect-ratio: 1;
+}
